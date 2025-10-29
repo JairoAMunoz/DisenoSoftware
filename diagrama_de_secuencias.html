@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="exe_effects.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>Diagrama de Secuencias | DisenoSoftware </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="JairoAntonioMuñozArango" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="exe_effects.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site" id="exe-node-7"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">DisenoSoftware</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Diseño de Software</a></li>
+   <li><a href="lenguaje_de_modelado_unificado__uml.html" class="no-ch">Lenguaje de Modelado Unificado - UML</a></li>
+   <li><a href="diagrama_de_casos_de_uso.html" class="no-ch">Diagrama de Casos de uso</a></li>
+   <li><a href="diagrama_de_clases.html" class="no-ch">Diagrama de Clases</a></li>
+   <li><a href="diagrama_de_actividades.html" class="no-ch">Diagrama de actividades</a></li>
+   <li id="active"><a href="diagrama_de_secuencias.html" class="active no-ch">Diagrama de Secuencias</a></li>
+   <li><a href="diagrama_despliegue.html" class="no-ch">Diagrama Despliegue</a></li>
+   <li><a href="prototipo_de_baja_fidelidad.html" class="no-ch">Prototipo de baja fidelidad</a></li>
+   <li><a href="referencias_bibliogrficas.html" class="no-ch">Referencias bibliográficas</a></li>
+   <li><a href="crditos.html" class="no-ch">Créditos</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="diagrama_de_actividades.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="diagrama_despliegue.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">Diagrama de Secuencias</h1></header>
+<article class="iDevice_wrapper textIdevice em_iDevice" id="id5">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Diagrama de Secuencias</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta5_132_2" class="block iDevice_content">
+<div class="exe-text"><div class="exe-fx exe-tabs">
+<h2>Que son</h2>
+<p>Los diagramas de secuencias son un tipo de diagrama UML que muestran cómo interactúan los objetos entre sí a lo largo del tiempo, mediante mensajes que se envían y reciben.</p>
+<p>Sirven para visualizar la comunicación entre clases, actores y componentes de un sistema en el orden en que ocurren las acciones.</p>
+<ul>
+<li>📌 Representan el <b>orden temporal</b> de los mensajes entre objetos o actores.</li>
+<li>🎯 Muestran <b>interacciones dinámicas</b> dentro de un sistema orientado a objetos.</li>
+<li>⏱️ Se leen <b>de arriba hacia abajo</b>, indicando el paso del tiempo.</li>
+<li>📬 Cada mensaje indica una <b>llamada de método o intercambio de información</b>.</li>
+<li>👤 Pueden incluir actores externos, objetos del sistema y retornos de mensajes.</li>
+<li>🔁 Permiten representar bucles, condiciones y creación/destrucción de objetos.</li>
+<li>🧩 Son útiles para diseñar y validar la lógica de procesos y algoritmos.</li>
+</ul>
+<table border="1" cellpadding="8" cellspacing="0">
+<thead style="background-color: #f2f2f2;">
+<tr>
+<th>Símbolo</th>
+<th>Elemento</th>
+<th>Descripción</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">👤</td>
+<td>Actor</td>
+<td>Entidad externa que interactúa con el sistema (usuario, otro sistema o dispositivo).</td>
+<td>Cliente, Administrador</td>
+</tr>
+<tr>
+<td style="text-align: center;">▭</td>
+<td>Objeto o Clase</td>
+<td>Elemento del sistema que participa en la interacción.</td>
+<td>Objeto: Pedido, Clase: SistemaVentas</td>
+</tr>
+<tr>
+<td style="text-align: center;">│</td>
+<td>Línea de vida (Lifeline)</td>
+<td>Línea vertical que representa la existencia del objeto a lo largo del tiempo.</td>
+<td>Objeto Pedido │</td>
+</tr>
+<tr>
+<td style="text-align: center;">▬</td>
+<td>Activación</td>
+<td>Rectángulo delgado sobre la línea de vida que indica cuándo el objeto está ejecutando una acción.</td>
+<td>Procesando solicitud</td>
+</tr>
+<tr>
+<td style="text-align: center;">⟶</td>
+<td>Mensaje sincrónico</td>
+<td>Llamada de método o envío de mensaje que requiere respuesta.</td>
+<td>Usuario ⟶ Sistema : iniciarSesión()</td>
+</tr>
+<tr>
+<td style="text-align: center;">⟵</td>
+<td>Mensaje de retorno</td>
+<td>Respuesta o devolución del resultado de una llamada sincrónica.</td>
+<td>Sistema ⟵ Usuario : resultadoLogin</td>
+</tr>
+<tr>
+<td style="text-align: center;">⤴️</td>
+<td>Mensaje asíncrono</td>
+<td>El emisor continúa sin esperar respuesta inmediata.</td>
+<td>Sensor ⤴️ Servidor : enviarDatos()</td>
+</tr>
+<tr>
+<td style="text-align: center;">💣</td>
+<td>Destrucción de objeto</td>
+<td>Marca el final de la existencia de un objeto, generalmente con una "X" al final de su línea de vida.</td>
+<td>Eliminar instancia de Pedido</td>
+</tr>
+<tr>
+<td style="text-align: center;">🔁</td>
+<td>Bucle o Iteración</td>
+<td>Representa repetición de mensajes bajo una condición específica.</td>
+<td>loop [cada ítem del carrito]</td>
+</tr>
+<tr>
+<td style="text-align: center;">⬜</td>
+<td>Condición / Alt</td>
+<td>Bloque que representa una decisión o flujo alternativo.</td>
+<td>alt [usuario válido] / [usuario no válido]</td>
+</tr>
+</tbody>
+</table>
+<h2>Simbología</h2>
+<p><img src="diagarama-de-secuencia.jpg" alt="" width="716" height="441" /></p>
+<h2>Ejemplo 1</h2>
+<p><strong><span style="font-size: 14pt;">Sistema Biblioteca</span></strong></p>
+<p><img src="diagramasecuencialibros.png" width="1006" height="757" /></p>
+<h2>Ejemplo 2</h2>
+<p><span style="font-size: 14pt;"><strong>Sistema de control - Hospital</strong></span></p>
+<p><img src="Diagrama_de_SecuenciasOK1.png" alt="" width="1516" height="865" /></p>
+</div>
+<p></p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="diagrama_de_actividades.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="diagrama_despliegue.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_intef_js.js"></script></body></html>

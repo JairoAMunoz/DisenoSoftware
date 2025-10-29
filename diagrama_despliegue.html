@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="exe_effects.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>Diagrama Despliegue | DisenoSoftware </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="JairoAntonioMuñozArango" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="exe_effects.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site" id="exe-node-9"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">DisenoSoftware</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Diseño de Software</a></li>
+   <li><a href="lenguaje_de_modelado_unificado__uml.html" class="no-ch">Lenguaje de Modelado Unificado - UML</a></li>
+   <li><a href="diagrama_de_casos_de_uso.html" class="no-ch">Diagrama de Casos de uso</a></li>
+   <li><a href="diagrama_de_clases.html" class="no-ch">Diagrama de Clases</a></li>
+   <li><a href="diagrama_de_actividades.html" class="no-ch">Diagrama de actividades</a></li>
+   <li><a href="diagrama_de_secuencias.html" class="no-ch">Diagrama de Secuencias</a></li>
+   <li id="active"><a href="diagrama_despliegue.html" class="active no-ch">Diagrama Despliegue</a></li>
+   <li><a href="prototipo_de_baja_fidelidad.html" class="no-ch">Prototipo de baja fidelidad</a></li>
+   <li><a href="referencias_bibliogrficas.html" class="no-ch">Referencias bibliográficas</a></li>
+   <li><a href="crditos.html" class="no-ch">Créditos</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="diagrama_de_secuencias.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="prototipo_de_baja_fidelidad.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">Diagrama Despliegue</h1></header>
+<article class="iDevice_wrapper textIdevice em_iDevice" id="id6">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Diagrama de Despliegue</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta6_133_2" class="block iDevice_content">
+<div class="exe-text"><div class="exe-fx exe-tabs">
+<h2>Que es</h2>
+<p>Los diagramas de despliegue UML muestran cómo se distribuyen los componentes de un sistema en el hardware, es decir, cómo se implementa físicamente el software en servidores, dispositivos o nodos de red.</p>
+<p>Representan la arquitectura física del sistema, incluyendo nodos, artefactos, conexiones y relaciones de comunicación.</p>
+<ul>
+<li>🖥️ Representan la <b>arquitectura física</b> del sistema (hardware y software desplegado).</li>
+<li>🔗 Muestran la <b>interconexión entre nodos</b> (servidores, dispositivos, redes).</li>
+<li>📦 Incluyen <b>artefactos</b>, que son los archivos, componentes o ejecutables que se despliegan en los nodos.</li>
+<li>🧩 Pueden reflejar la relación entre el <b>entorno de desarrollo, prueba y producción</b>.</li>
+<li>⚙️ Se utilizan para planificar la <b>infraestructura técnica</b> de un sistema distribuido.</li>
+<li>🌐 Ayudan a visualizar <b>dónde y cómo se ejecutan los componentes de software</b>.</li>
+</ul>
+<table border="1" cellpadding="8" cellspacing="0">
+<thead style="background-color: #f2f2f2;">
+<tr>
+<th>Símbolo</th>
+<th>Elemento</th>
+<th>Descripción</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">🖥️</td>
+<td>Nodo (Node)</td>
+<td>Representa un dispositivo físico o recurso de hardware donde se ejecuta el software.</td>
+<td>Servidor Web, PC Cliente, Router</td>
+</tr>
+<tr>
+<td style="text-align: center;">📦</td>
+<td>Artefacto (Artifact)</td>
+<td>Archivo o componente físico desplegado en un nodo (ejecutable, librería, base de datos, etc.).</td>
+<td>app.jar, baseDatos.sql, config.xml</td>
+</tr>
+<tr>
+<td style="text-align: center;">📡</td>
+<td>Conexión / Asociación de comunicación</td>
+<td>Línea que muestra la comunicación o enlace entre dos nodos.</td>
+<td>Servidor Web ─── Servidor de Base de Datos</td>
+</tr>
+<tr>
+<td style="text-align: center;">🏗️</td>
+<td>Dispositivo</td>
+<td>Hardware físico que aloja nodos o artefactos.</td>
+<td>Computador, Dispositivo móvil, Servidor</td>
+</tr>
+<tr>
+<td style="text-align: center;">🧩</td>
+<td>Componente</td>
+<td>Parte lógica del sistema que puede ser desplegada como un artefacto.</td>
+<td>Componente de Autenticación, API REST</td>
+</tr>
+<tr>
+<td style="text-align: center;">☁️</td>
+<td>Nube o Red</td>
+<td>Representa una red o infraestructura externa donde residen los nodos.</td>
+<td>Internet, Red Local</td>
+</tr>
+<tr>
+<td style="text-align: center;">🗂️</td>
+<td>Subsistema</td>
+<td>Conjunto de componentes o artefactos relacionados dentro de un mismo nodo.</td>
+<td>Subsistema de Gestión de Usuarios</td>
+</tr>
+<tr>
+<td style="text-align: center;">⟶</td>
+<td>Dependencia</td>
+<td>Indica que un nodo o artefacto depende de otro para funcionar.</td>
+<td>Cliente ⟶ Servidor</td>
+</tr>
+</tbody>
+</table>
+<h2>Simbología</h2>
+<p><img src="Desplieguesimbolos.jpg" alt="" width="747" height="915" /></p>
+<p><img src="Diagrama-de-componentes.png" alt="" width="594" height="502" /></p>
+<h2>Ejemplo 1</h2>
+<p><span style="font-size: 14pt;"><strong>Sistema Biblioteca</strong></span></p>
+<p><img src="desplieguelibros.png" alt="" width="1402" height="543" /></p>
+<h2>Ejemplo 2</h2>
+<p><span style="font-size: 14pt;"><strong>Sistema de control - Hospital</strong></span></p>
+<p><strong>Forma 1</strong></p>
+<p><img src="Diagrama_de_ComponentesOK.png" alt="" width="4060" height="2465" /></p>
+<p><strong>Forma 2</strong></p>
+<p><strong><img src="Diagrama_de_componentes.jpg" alt="" width="761" height="921" /></strong></p>
+</div>
+<p></p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="diagrama_de_secuencias.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="prototipo_de_baja_fidelidad.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_intef_js.js"></script></body></html>
